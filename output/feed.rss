@@ -7,7 +7,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:41:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 13:50:49 +0000</lastBuildDate>
+    <item>
+      <title>FEMA Daily Ops Briefing 12-03-2026</title>
+      <link>https://content.govdelivery.com/attachments/USDHSFEMA/2026/12/03/file_attachments/3880527/FEMA%20Daily%20Ops%20Briefing%2012-03-2026.pdf</link>
+      <description>&lt;a link="https://content.govdelivery.com/attachments/USDHSFEMA/2026/12/03/file_attachments/3880527/FEMA%20Daily%20Ops%20Briefing%2012-03-2026.pdf"&gt;FEMA Daily Ops Briefing 12-03-2026&lt;/a&gt;</description>
+      <guid isPermaLink="false">data-liberation-project:fema-daily-ops-email-to-rss:c1e2e118bc5ba0df25160c3229541d7fa609912f</guid>
+      <pubDate>Thu, 03 Dec 2026 13:50:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>FEMA Daily Ops Briefing 12-02-2026</title>
+      <link>https://content.govdelivery.com/attachments/USDHSFEMA/2026/12/02/file_attachments/3878971/FEMA%20Daily%20Ops%20Briefing%2012-02-2026.pdf</link>
+      <description>&lt;a link="https://content.govdelivery.com/attachments/USDHSFEMA/2026/12/02/file_attachments/3878971/FEMA%20Daily%20Ops%20Briefing%2012-02-2026.pdf"&gt;FEMA Daily Ops Briefing 12-02-2026&lt;/a&gt;</description>
+      <guid isPermaLink="false">data-liberation-project:fema-daily-ops-email-to-rss:554181c068af782334983b78c1175da2876a0703</guid>
+      <pubDate>Wed, 02 Dec 2026 13:53:52 +0000</pubDate>
+    </item>
     <item>
       <title>FEMA Daily Ops Briefing 12-01-2026</title>
       <link>https://content.govdelivery.com/attachments/USDHSFEMA/2026/12/01/file_attachments/3876589/FEMA%20Daily%20Ops%20Briefing%2012-01-2026.pdf</link>
@@ -210,13 +224,6 @@
       <description>&lt;a link="https://content.govdelivery.com/attachments/USDHSFEMA/2026/11/03/file_attachments/3843544/FEMA%20Daily%20Ops%20Briefing%2011-03-2026.pdf"&gt;FEMA Daily Ops Briefing 11-03-2026&lt;/a&gt;</description>
       <guid isPermaLink="false">data-liberation-project:fema-daily-ops-email-to-rss:b2ff1b9837f27936874b76f021bd798749802505</guid>
       <pubDate>Tue, 03 Nov 2026 14:06:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>FEMA Daily Ops Briefing 11-02-2026</title>
-      <link>https://content.govdelivery.com/attachments/USDHSFEMA/2026/11/02/file_attachments/3841761/FEMA%20Daily%20Ops%20Briefing%2011-02-2026.pdf</link>
-      <description>&lt;a link="https://content.govdelivery.com/attachments/USDHSFEMA/2026/11/02/file_attachments/3841761/FEMA%20Daily%20Ops%20Briefing%2011-02-2026.pdf"&gt;FEMA Daily Ops Briefing 11-02-2026&lt;/a&gt;</description>
-      <guid isPermaLink="false">data-liberation-project:fema-daily-ops-email-to-rss:c4e5c103473530b3e83294ed4b2034d13c69422b</guid>
-      <pubDate>Mon, 02 Nov 2026 14:01:14 +0000</pubDate>
     </item>
   </channel>
 </rss>
