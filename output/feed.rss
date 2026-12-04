@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 13:50:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 13:38:50 +0000</lastBuildDate>
+    <item>
+      <title>FEMA Daily Ops Briefing 12-04-2026</title>
+      <link>https://content.govdelivery.com/attachments/USDHSFEMA/2026/12/04/file_attachments/3882309/FEMA%20Daily%20Ops%20Briefing%2012-04-2026.pdf</link>
+      <description>&lt;a link="https://content.govdelivery.com/attachments/USDHSFEMA/2026/12/04/file_attachments/3882309/FEMA%20Daily%20Ops%20Briefing%2012-04-2026.pdf"&gt;FEMA Daily Ops Briefing 12-04-2026&lt;/a&gt;</description>
+      <guid isPermaLink="false">data-liberation-project:fema-daily-ops-email-to-rss:1fd3d1bc13067aae38ecce3f0a4bd6d6ca493a36</guid>
+      <pubDate>Fri, 04 Dec 2026 13:38:50 +0000</pubDate>
+    </item>
     <item>
       <title>FEMA Daily Ops Briefing 12-03-2026</title>
       <link>https://content.govdelivery.com/attachments/USDHSFEMA/2026/12/03/file_attachments/3880527/FEMA%20Daily%20Ops%20Briefing%2012-03-2026.pdf</link>
@@ -210,13 +217,6 @@
       <description>&lt;a link="https://content.govdelivery.com/attachments/USDHSFEMA/2026/11/05/file_attachments/3847469/FEMA%20Daily%20Ops%20Briefing%2011-05-2026.pdf"&gt;FEMA Daily Ops Briefing 11-05-2026&lt;/a&gt;</description>
       <guid isPermaLink="false">data-liberation-project:fema-daily-ops-email-to-rss:26b5aa8ff749a7d020c61f3adbaa15df8aa34727</guid>
       <pubDate>Thu, 05 Nov 2026 13:59:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>FEMA Daily Ops Briefing 11-04-2026</title>
-      <link>https://content.govdelivery.com/attachments/USDHSFEMA/2026/11/04/file_attachments/3845770/FEMA%20Daily%20Ops%20Briefing%2011-04-2026.pdf</link>
-      <description>&lt;a link="https://content.govdelivery.com/attachments/USDHSFEMA/2026/11/04/file_attachments/3845770/FEMA%20Daily%20Ops%20Briefing%2011-04-2026.pdf"&gt;FEMA Daily Ops Briefing 11-04-2026&lt;/a&gt;</description>
-      <guid isPermaLink="false">data-liberation-project:fema-daily-ops-email-to-rss:4969613f7bdd2aaee825ef6a413ecf82cf16a0bf</guid>
-      <pubDate>Wed, 04 Nov 2026 14:22:14 +0000</pubDate>
     </item>
   </channel>
 </rss>
